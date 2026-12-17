@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "Spice Hub",
+    "orders": 46,
+    "revenue": 26579,
+    "average_order_value": 577.8
+  },
+  {
+    "_id": "Curry Kitchen",
+    "orders": 24,
+    "revenue": 13794,
+    "average_order_value": 574.75
+  },
+  {
+    "_id": "Wok Express",
+    "orders": 23,
+    "revenue": 13508,
+    "average_order_value": 587.3
+  },
+  {
+    "_id": "Urban Bites",
+    "orders": 24,
+    "revenue": 13128,
+    "average_order_value": 547
+  },
+  {
+    "_id": "Pizza Corner",
+    "orders": 23,
+    "revenue": 13114,
+    "average_order_value": 570.17
+  },
+  {
+    "_id": "Bowl House",
+    "orders": 23,
+    "revenue": 12695,
+    "average_order_value": 551.96
+  }
+]
