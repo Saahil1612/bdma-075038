@@ -1,0 +1,39 @@
+[
+  {
+    "$match": {
+      "status": "Delivered"
+    }
+  },
+  {
+    "$group": {
+      "_id": "$restaurant",
+      "orders": {
+        "$sum": 1
+      },
+      "revenue": {
+        "$sum": "$order_amount"
+      },
+      "average_order_value": {
+        "$avg": "$order_amount"
+      }
+    }
+  },
+  {
+    "$project": {
+      "orders": 1,
+      "revenue": 1,
+      "average_order_value": {
+        "$round": [
+          "$average_order_value",
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "revenue": -1,
+      "_id": 1
+    }
+  }
+]
