@@ -4,7 +4,7 @@
 **Roll No.:** 075038  
 **College:** FORE School of Management  
 **Programme:** PGDM (BDA)  
-**Subject:** BDMA (Big Data Management and Analytics)
+**Subject:** BDMA
 
 Source: F1DB contributors, F1DB v2026.23.0, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://github.com/f1db/f1db. Processed subset obtained from https://github.com/YashAhlawat07/FORE-BDMA-F1-Performance-Analytics/tree/main/data/processed/2015-2026. All nine processed CSV files reproduced without intentional field or row changes.
 
