@@ -1,0 +1,31 @@
+product_id,product_name,category,price,stock
+P001,Rice,Grocery,290,110
+P002,Wheat Flour,Grocery,260,14
+P003,Sugar,Grocery,370,146
+P004,Tea,Grocery,360,93
+P005,Coffee,Grocery,440,104
+P006,Pasta,Grocery,310,29
+P007,Soap,Personal Care,280,43
+P008,Shampoo,Personal Care,410,17
+P009,Toothpaste,Personal Care,300,138
+P010,Face Wash,Personal Care,440,83
+P011,Body Lotion,Personal Care,170,100
+P012,Hand Wash,Personal Care,330,58
+P013,Notebook,Stationery,140,145
+P014,Pen Pack,Stationery,200,19
+P015,Pencil Pack,Stationery,320,122
+P016,Marker,Stationery,260,133
+P017,Stapler,Stationery,180,11
+P018,Folder,Stationery,320,100
+P019,Detergent,Home Care,100,102
+P020,Floor Cleaner,Home Care,140,48
+P021,Dishwash Liquid,Home Care,210,64
+P022,Sponge Pack,Home Care,210,134
+P023,Glass Cleaner,Home Care,320,137
+P024,Trash Bags,Home Care,400,57
+P025,USB Cable,Electronics,800,47
+P026,Earphones,Electronics,800,41
+P027,Mouse,Electronics,750,73
+P028,Keyboard,Electronics,1450,65
+P029,Power Bank,Electronics,1150,13
+P030,Phone Charger,Electronics,1050,102
