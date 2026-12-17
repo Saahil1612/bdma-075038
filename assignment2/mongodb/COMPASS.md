@@ -1,0 +1,2 @@
+# Compass instructions
+Create database F1_analytics_2015-2026 and collection race_results. Import data/cleaned/race_results.csv once into an empty collection. Select integer types for raceId, year and position number fields; select string for positionText, driverId and constructorId. In Aggregations > Text mode paste the entire array from each queries JSON file and click Run. Expected results are in outputs. No shell required.
