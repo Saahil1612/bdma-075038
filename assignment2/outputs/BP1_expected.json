@@ -1,0 +1,187 @@
+[
+  {
+    "_id": "marcus-ericsson",
+    "races": 62,
+    "avgGain": 3.56
+  },
+  {
+    "_id": "felipe-nasr",
+    "races": 34,
+    "avgGain": 3.26
+  },
+  {
+    "_id": "stoffel-vandoorne",
+    "races": 34,
+    "avgGain": 3.21
+  },
+  {
+    "_id": "lance-stroll",
+    "races": 169,
+    "avgGain": 2.6
+  },
+  {
+    "_id": "nicholas-latifi",
+    "races": 51,
+    "avgGain": 2.39
+  },
+  {
+    "_id": "guanyu-zhou",
+    "races": 56,
+    "avgGain": 2.11
+  },
+  {
+    "_id": "oliver-bearman",
+    "races": 39,
+    "avgGain": 2.05
+  },
+  {
+    "_id": "esteban-ocon",
+    "races": 169,
+    "avgGain": 1.87
+  },
+  {
+    "_id": "sergio-perez",
+    "races": 206,
+    "avgGain": 1.75
+  },
+  {
+    "_id": "daniil-kvyat",
+    "races": 75,
+    "avgGain": 1.71
+  },
+  {
+    "_id": "franco-colapinto",
+    "races": 43,
+    "avgGain": 1.58
+  },
+  {
+    "_id": "alexander-albon",
+    "races": 119,
+    "avgGain": 1.47
+  },
+  {
+    "_id": "kimi-raikkonen",
+    "races": 117,
+    "avgGain": 1.28
+  },
+  {
+    "_id": "fernando-alonso",
+    "races": 165,
+    "avgGain": 1.21
+  },
+  {
+    "_id": "mick-schumacher",
+    "races": 36,
+    "avgGain": 1.14
+  },
+  {
+    "_id": "romain-grosjean",
+    "races": 85,
+    "avgGain": 1.07
+  },
+  {
+    "_id": "antonio-giovinazzi",
+    "races": 54,
+    "avgGain": 1.02
+  },
+  {
+    "_id": "felipe-massa",
+    "races": 50,
+    "avgGain": 0.92
+  },
+  {
+    "_id": "kevin-magnussen",
+    "races": 135,
+    "avgGain": 0.89
+  },
+  {
+    "_id": "sebastian-vettel",
+    "races": 142,
+    "avgGain": 0.83
+  },
+  {
+    "_id": "gabriel-bortoleto",
+    "races": 39,
+    "avgGain": 0.79
+  },
+  {
+    "_id": "daniel-ricciardo",
+    "races": 159,
+    "avgGain": 0.74
+  },
+  {
+    "_id": "lewis-hamilton",
+    "races": 239,
+    "avgGain": 0.72
+  },
+  {
+    "_id": "max-verstappen",
+    "races": 220,
+    "avgGain": 0.67
+  },
+  {
+    "_id": "pierre-gasly",
+    "races": 175,
+    "avgGain": 0.67
+  },
+  {
+    "_id": "nico-hulkenberg",
+    "races": 161,
+    "avgGain": 0.58
+  },
+  {
+    "_id": "liam-lawson",
+    "races": 51,
+    "avgGain": 0.57
+  },
+  {
+    "_id": "carlos-sainz-jr",
+    "races": 208,
+    "avgGain": 0.52
+  },
+  {
+    "_id": "charles-leclerc",
+    "races": 169,
+    "avgGain": 0.28
+  },
+  {
+    "_id": "george-russell",
+    "races": 157,
+    "avgGain": 0.27
+  },
+  {
+    "_id": "oscar-piastri",
+    "races": 85,
+    "avgGain": 0.13
+  },
+  {
+    "_id": "yuki-tsunoda",
+    "races": 97,
+    "avgGain": 0.09
+  },
+  {
+    "_id": "kimi-antonelli",
+    "races": 43,
+    "avgGain": 0.05
+  },
+  {
+    "_id": "lando-norris",
+    "races": 161,
+    "avgGain": -0.06
+  },
+  {
+    "_id": "valtteri-bottas",
+    "races": 197,
+    "avgGain": -0.26
+  },
+  {
+    "_id": "nico-rosberg",
+    "races": 38,
+    "avgGain": -0.79
+  },
+  {
+    "_id": "isack-hadjar",
+    "races": 38,
+    "avgGain": -1.45
+  }
+]
