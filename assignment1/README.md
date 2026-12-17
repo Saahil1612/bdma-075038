@@ -4,7 +4,7 @@
 **Roll No.:** 075038  
 **College:** FORE School of Management  
 **Programme:** PGDM (BDA)  
-**Subject:** BDMA (Big Data Management and Analytics)
+**Subject:** BDMA
 
 Synthetic retail dataset: 50 customers, 30 products and 200 single-product orders. Raw and cleaned CSVs are in `data/`. See the data dictionary, cleaning log, queries and results. No Excel formulas were used.
 
