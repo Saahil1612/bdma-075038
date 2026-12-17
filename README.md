@@ -4,7 +4,7 @@
 **Roll No.:** 075038  
 **College:** FORE School of Management  
 **Programme:** PGDM (BDA)  
-**Subject:** BDMA (Big Data Management and Analytics)
+**Subject:** BDMA
 
 - [Assignment 1 — SmartMart retail management](assignment1/README.md)
 - [Assignment 2 — Formula 1 performance analytics](assignment2/README.md)
