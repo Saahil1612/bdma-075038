@@ -1,0 +1,90 @@
+[
+  {
+    "$match": {
+      "gridPositionNumber": {
+        "$gte": 1,
+        "$lte": 3
+      },
+      "positionText": {
+        "$nin": [
+          "DNS",
+          "DNP",
+          "DNQ",
+          "DNPQ",
+          "WD"
+        ]
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$constructorId",
+      "top3Starts": {
+        "$sum": 1
+      },
+      "podiums": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$gte": [
+                    "$positionNumber",
+                    1
+                  ]
+                },
+                {
+                  "$lte": [
+                    "$positionNumber",
+                    3
+                  ]
+                },
+                {
+                  "$regexMatch": {
+                    "input": "$positionText",
+                    "regex": "^[0-9]+$"
+                  }
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$match": {
+      "top3Starts": {
+        "$gte": 10
+      }
+    }
+  },
+  {
+    "$set": {
+      "conversion": {
+        "$round": [
+          {
+            "$multiply": [
+              100,
+              {
+                "$divide": [
+                  "$podiums",
+                  "$top3Starts"
+                ]
+              }
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "conversion": -1,
+      "_id": 1
+    }
+  }
+]
