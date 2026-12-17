@@ -1,0 +1,54 @@
+[
+  {
+    "$match": {
+      "positionNumber": {
+        "$gt": 0
+      },
+      "qualificationPositionNumber": {
+        "$gt": 0
+      },
+      "positionText": {
+        "$regex": "^[0-9]+$"
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$driverId",
+      "races": {
+        "$sum": 1
+      },
+      "avgGain": {
+        "$avg": {
+          "$subtract": [
+            "$qualificationPositionNumber",
+            "$positionNumber"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$match": {
+      "races": {
+        "$gte": 30
+      }
+    }
+  },
+  {
+    "$set": {
+      "avgGain": {
+        "$round": [
+          "$avgGain",
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "avgGain": -1,
+      "_id": 1
+    }
+  }
+]
