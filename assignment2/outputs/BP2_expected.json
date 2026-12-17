@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "red-bull",
+    "top3Starts": 165,
+    "podiums": 125,
+    "conversion": 75.76
+  },
+  {
+    "_id": "mercedes",
+    "top3Starts": 290,
+    "podiums": 218,
+    "conversion": 75.17
+  },
+  {
+    "_id": "mclaren",
+    "top3Starts": 88,
+    "podiums": 61,
+    "conversion": 69.32
+  },
+  {
+    "_id": "ferrari",
+    "top3Starts": 187,
+    "podiums": 116,
+    "conversion": 62.03
+  },
+  {
+    "_id": "williams",
+    "top3Starts": 11,
+    "podiums": 2,
+    "conversion": 18.18
+  }
+]
