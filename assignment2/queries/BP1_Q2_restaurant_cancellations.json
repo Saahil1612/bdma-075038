@@ -1,0 +1,52 @@
+[
+  {
+    "$group": {
+      "_id": "$restaurant",
+      "total_orders": {
+        "$sum": 1
+      },
+      "cancelled": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$status",
+                "Cancelled"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "total_orders": 1,
+      "cancelled": 1,
+      "cancellation_pct": {
+        "$round": [
+          {
+            "$multiply": [
+              {
+                "$divide": [
+                  "$cancelled",
+                  "$total_orders"
+                ]
+              },
+              100
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "cancellation_pct": -1,
+      "_id": 1
+    }
+  }
+]
