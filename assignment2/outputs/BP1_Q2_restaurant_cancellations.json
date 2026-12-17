@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "Bowl House",
+    "total_orders": 26,
+    "cancelled": 3,
+    "cancellation_pct": 11.54
+  },
+  {
+    "_id": "Wok Express",
+    "total_orders": 26,
+    "cancelled": 3,
+    "cancellation_pct": 11.54
+  },
+  {
+    "_id": "Spice Hub",
+    "total_orders": 51,
+    "cancelled": 5,
+    "cancellation_pct": 9.8
+  },
+  {
+    "_id": "Pizza Corner",
+    "total_orders": 25,
+    "cancelled": 2,
+    "cancellation_pct": 8
+  },
+  {
+    "_id": "Curry Kitchen",
+    "total_orders": 26,
+    "cancelled": 2,
+    "cancellation_pct": 7.69
+  },
+  {
+    "_id": "Urban Bites",
+    "total_orders": 26,
+    "cancelled": 2,
+    "cancellation_pct": 7.69
+  }
+]
